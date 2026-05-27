@@ -1,0 +1,26 @@
+{
+  "questions": [
+    {
+      "question_text": "Did Mercia Asset Management PLC mention any mergers or acquisitions in the annual report?",
+      "kind": "boolean",
+      "value": null,
+      "references": [],
+      "error": "ValueError: No report found with 'Mercia Asset Management PLC' company name.",
+      "answer_details": {
+        "$ref": "#/answer_details/0"
+      }
+    }
+  ],
+  "answer_details": [
+    {
+      "error_traceback": "Traceback (most recent call last):\n  File \"E:\\知乎大模型课程\\25-项目实战：企业知识库\\RAG-Challenge-2-main\\src\\questions_processing.py\", line 284, in _process_single_question\n    answer_dict = self.process_question(question_text, schema)\n  File \"E:\\知乎大模型课程\\25-项目实战：企业知识库\\RAG-Challenge-2-main\\src\\questions_processing.py\", line 198, in process_question\n    answer_dict = self.get_answer_for_company(company_name=company_name, question=question, schema=schema)\n  File \"E:\\知乎大模型课程\\25-项目实战：企业知识库\\RAG-Challenge-2-main\\src\\questions_processing.py\", line 137, in get_answer_for_company\n    retrieval_results = retriever.retrieve_all(company_name)\n  File \"E:\\知乎大模型课程\\25-项目实战：企业知识库\\RAG-Challenge-2-main\\src\\retrieval.py\", line 269, in retrieve_all\n    raise ValueError(f\"No report found with '{company_name}' company name.\")\nValueError: No report found with 'Mercia Asset Management PLC' company name.\n",
+      "self": "#/answer_details/0"
+    }
+  ],
+  "statistics": {
+    "total_questions": 1,
+    "error_count": 1,
+    "na_count": 0,
+    "success_count": 0
+  }
+}

@@ -1,0 +1,30 @@
+# ===== Agent 核心 =====
+openai>=1.51.0            # DeepSeek API (OpenAI 兼容)
+pydantic>=2.9.0           # 结构化输出 schema
+python-dotenv>=1.0.0      # 环境变量管理
+tenacity>=9.0.0           # 重试机制
+json_repair>=0.35.0       # JSON 修复
+tiktoken>=0.8.0           # Token 计数
+
+# ===== RAG 检索 =====
+faiss-cpu>=1.9.0          # 向量数据库
+rank-bm25>=0.2.2          # BM25 关键词检索
+langchain>=0.3.0          # 文本分块
+numpy>=1.26.0             # 数值计算
+pandas>=2.2.0             # 数据处理
+
+# ===== PDF 解析 =====
+PyMuPDF>=1.24.0           # CPU 友好的 PDF 解析 (替代 Docling)
+
+# ===== 本地 Embedding =====
+sentence-transformers>=3.0.0   # 本地 BGE 模型 (CPU 友好)
+
+# ===== Web 前端 =====
+streamlit>=1.40.0         # 交互式聊天界面
+
+# ===== CLI & 工具 =====
+click>=8.1.0              # 命令行接口
+tqdm>=4.66.0              # 进度条
+httpx>=0.27.0             # HTTP 客户端
+tabulate>=0.9.0           # 表格格式化
+pyprojroot>=0.3.0         # 项目根目录定位
